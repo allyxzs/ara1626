@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Occipital lobe",
+      "group": "vision",
+      "strength": 8,
+      "sessions": 12,
+      "minutes": 20
+    },
+    {
+      "name": "Temporal lobe",
+      "group": "hearing",
+      "strength": 7,
+      "sessions": 10,
+      "minutes": 15
+    },
+    {
+      "name": "Parietal lobe",
+      "group": "touch",
+      "strength": 6,
+      "sessions": 8,
+      "minutes": 15
+    },
+    {
+      "name": "Insula",
+      "group": "taste",
+      "strength": 4,
+      "sessions": 5,
+      "minutes": 10
+    },
+    {
+      "name": "Olfactory bulb",
+      "group": "smell",
+      "strength": 5,
+      "sessions": 6,
+      "minutes": 10
+    },
+    {
+      "name": "Cerebellum",
+      "group": "balance",
+      "strength": 9,
+      "sessions": 14,
+      "minutes": 20
+    }
+  ]
+}
